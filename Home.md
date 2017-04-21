@@ -1,0 +1,17 @@
+Welcome to the AnimeSB wiki!
+
+# Anime in Small Basic
+Anime is a tool to create animation program written in Microsoft Small Basic.  Anime outputs also SVG animation code.
+
+This project is in very early stage.  You can see the current status of this project in a thread of Small Basic forum [How to Create Animation with Small Basic](https://social.msdn.microsoft.com/Forums/en-US/047dbf49-39cd-4055-9c5a-62387d02d823/how-to-create-animation-with-small-basic).
+
+[[https://github.com/nonkit/AnimeSB/blob/master/img/Home_Anime03a.png]]
+
+# FOR USE
+* TBD
+# FOR DEVELOPMENT
+* [Basic Concept](Basic-Concept)
+* [Design Pattern](Design-Pattern)
+* [Group Array Specification](https://smallwikipad.codeplex.com/wikipage?title=Group%20Array%20Specification&referringTitle=Documentation)
+
+***
