@@ -1,4 +1,4 @@
-Welcome to the AnimeSB wiki!
+Welcome to the Anime wiki!
 
 # Anime in Small Basic
 Anime is a tool to create animation program written in Microsoft Small Basic.  Anime outputs also SVG animation code.
