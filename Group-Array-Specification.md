@@ -2,7 +2,7 @@
 
 # Group Array Specification
 
-Version 0.4.1<br>
+Version 0.4.2<br>
 Nonki Takahashi
 
 ## Purpose
@@ -44,6 +44,6 @@ The name of the array is **group**.
 1. x, y, width, height properties are not accurate if there are rotated shapes.
 ___
 ## See Also
-- [Shape Array Specification](Shape-Array-Specification)
+- [Shape Array Specification](https://github.com/nonkit/Shapes/wiki/Shape-Array-Specification)
 ___
 Copyright (c) 2015-2017 Nonki Takahashi.  All rights reserved.
