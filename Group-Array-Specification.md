@@ -2,7 +2,7 @@
 
 # Group Array Specification
 
-Version 0.4.2<br>
+Version 0.4.3<br>
 Nonki Takahashi
 
 ## Purpose
@@ -31,6 +31,8 @@ The name of the array is **group**.
 ### Subroutines
 - **Group_Add** - add shapes as a group
 - **Group_Flip** - flip the group
+- **Group_GetIndexOf** - get the index of the group
+- **Group_GetPos** - get the position of the group
 - **Group_Hide** - hide the group
 - **Group_Init** - initialize for group array
 - **Group_Move** - move the group
