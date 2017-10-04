@@ -2,7 +2,7 @@
 
 # Group Array Specification
 
-Version 0.4.3<br>
+Version 0.4.4<br>
 Nonki Takahashi
 
 ## Purpose
@@ -30,14 +30,14 @@ The name of the array is **group**.
 
 ### Subroutines
 - **Group_Add** - add shapes as a group
-- **Group_Flip** - flip the group
+- **Group_Flip** - flip the group around the y axis
 - **Group_GetIndexOf** - get the index of the group
 - **Group_GetPos** - get the position of the group
 - **Group_Hide** - hide the group
 - **Group_Init** - initialize for group array
 - **Group_Move** - move the group
 - **Group_Remove** - remove the group
-- **Group_Rotate** - rotate the group (from center or given point)
+- **Group_Rotate** - rotate the group around the z axis (from center or given point)
 - **Group_Show** - show the group
 - **Group_Zoom** - zoom the group
 
