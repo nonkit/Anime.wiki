@@ -2,7 +2,7 @@
 
 # Group Array Specification
 
-Version 0.4.4<br>
+Version 0.4.5<br>
 Nonki Takahashi
 
 ## Purpose
@@ -30,7 +30,7 @@ The name of the array is **group**.
 
 ### Subroutines
 - **Group_Add** - add shapes as a group
-- **Group_Flip** - flip the group around the y axis
+- **[Group_Flip](https://gist.github.com/nonkit/3eabefdae4b223f77c90a8755bac3944)** - flip the group around the y axis
 - **Group_GetIndexOf** - get the index of the group
 - **Group_GetPos** - get the position of the group
 - **Group_Hide** - hide the group
@@ -48,4 +48,4 @@ ___
 ## See Also
 - [Shape Array Specification](https://github.com/nonkit/Shapes/wiki/Shape-Array-Specification)
 ___
-Copyright (c) 2015-2017 Nonki Takahashi.  All rights reserved.
+Copyright (c) 2015-2019 Nonki Takahashi.  All rights reserved.
