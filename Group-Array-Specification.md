@@ -2,7 +2,7 @@
 
 # Group Array Specification
 
-Version 0.4.5<br>
+Version 0.4.6<br>
 Nonki Takahashi
 
 ## Purpose
@@ -21,7 +21,8 @@ The name of the array is **group**.
 - **y** - y coordinate of the group position.
 - **width** - width of the group position.
 - **height** - height of the group position.
-- **scale** - scale to zoom the group.
+- **scaleX** - scaleX to zoom the group.
+- **scaleY** - scaleY to zoom the group.
 - **angle** - angle to rotate the group.
 - **cx** - x coordinate of the rotate center of the group.
 - **cy** - y coordinate of the rotate center of the group.
@@ -29,7 +30,7 @@ The name of the array is **group**.
 - **n** - number of shapes.
 
 ### Subroutines
-- **Group_Add** - add shapes as a group
+- **[Group_Add](https://gist.github.com/nonkit/c2b27b8f702313a1c68641bcf30ec2a8)** - add shapes as a group
 - **[Group_Flip](https://gist.github.com/nonkit/3eabefdae4b223f77c90a8755bac3944)** - flip the group around the y axis
 - **Group_GetIndexOf** - get the index of the group
 - **Group_GetPos** - get the position of the group
@@ -37,9 +38,9 @@ The name of the array is **group**.
 - **Group_Init** - initialize for group array
 - **Group_Move** - move the group
 - **Group_Remove** - remove the group
-- **Group_Rotate** - rotate the group around the z axis (from center or given point)
+- **[Group_Rotate](https://gist.github.com/nonkit/6e520577d05505d041a8510d82cd214c)** - rotate the group around the z axis (from center or given point)
 - **Group_Show** - show the group
-- **Group_Zoom** - zoom the group
+- **[Group_Zoom](https://gist.github.com/nonkit/37749dbc92f88601d013bc1ef1114e80)** - zoom the group
 
 ### Known Issues
 1. Text can't be flipped correctly.
