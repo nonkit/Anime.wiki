@@ -2,7 +2,7 @@
 
 # Group Array Specification
 
-Version 0.4.6<br>
+Version 0.4.7<br>
 Nonki Takahashi
 
 ## Purpose
@@ -36,7 +36,7 @@ The name of the array is **group**.
 - **Group_GetPos** - get the position of the group
 - **Group_Hide** - hide the group
 - **Group_Init** - initialize for group array
-- **Group_Move** - move the group
+- **[Group_Move](https://gist.github.com/nonkit/5e388d70b95b5ad9001758f35d5db17d)** - move the group
 - **Group_Remove** - remove the group
 - **[Group_Rotate](https://gist.github.com/nonkit/6e520577d05505d041a8510d82cd214c)** - rotate the group around the z axis (from center or given point)
 - **Group_Show** - show the group
