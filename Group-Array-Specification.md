@@ -2,7 +2,7 @@
 
 # Group Array Specification
 
-Version 0.4.9<br>
+Version 0.5.0<br>
 Nonki Takahashi
 
 ## Purpose
@@ -32,7 +32,7 @@ The name of the array is **group**.
 ### Subroutines
 - **[Group_Add](https://gist.github.com/nonkit/c2b27b8f702313a1c68641bcf30ec2a8)** - add shapes as a group
 - **[Group_Flip](https://gist.github.com/nonkit/3eabefdae4b223f77c90a8755bac3944)** - flip the group around the y axis
-- **Group_GetIndexOf** - get the index of the group
+- **[Group_GetIndexOf](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - get the index of the group
 - **Group_GetPos** - get the position of the group
 - **Group_Hide** - hide the group
 - **Group_Init** - initialize for group array
