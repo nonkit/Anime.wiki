@@ -2,7 +2,7 @@
 
 # Sprite Array Specification
 
-Version 0.6.0<br>
+Version 0.6.1<br>
 Nonki Takahashi
 
 ## Purpose
@@ -12,10 +12,10 @@ This specification is to define the sprite array for shapes in Microsoft Small B
 In this specification, data format and subroutines for the sprite array are defined.
 
 ### Data Format
-**The Array**
+#### The Array
 The name of the array is **sprite**.
 
-### Properties (indices)
+#### Properties (indices)
 - **name** - the sprite name.
 - **x** - x coordinate of the sprite position.
 - **y** - y coordinate of the sprite position.
