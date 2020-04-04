@@ -1,6 +1,6 @@
-# Shape Array Polygon Extension Specification
+# Shape Array Extended Specification
 
-Version 1.0.1<br>
+Version 1.0.2<br>
 Nonki Takahashi
 
 ## Purpose
@@ -20,7 +20,7 @@ The name of the array is **shape**.
 
 #### Indices
 In the shape array, following indices are used.
-- **func** - functions are **poly** (polygon).
+- **func** - function is **poly** (polygon).
 - **x** - the x co-ordinate on the left of the shape.
 - **y** - the y co-ordinate on the top of the shape.
 - **width** - width for polygon and text.
@@ -33,7 +33,13 @@ In the shape array, following indices are used.
 - **rx** - (internal use only) the x co-ordinate of original point for rotated shape. 
 - **ry** - (internal use only) the y co-ordinate of original point for rotated shape. 
 
-![polygon](https://github.com/nonkit/Shapes/wiki/PolygonParam.png)
+![polygon](https://github.com/nonkit/Anime/wiki/PolygonParam.png)
+
+### Virtual Functions (Read Only)
+These functions are read only and converted other functions above.
+
+- **func** - function is only **path**.
+- **d** - path definition just like SVG.
 
 ### Subroutines
 - **[Shapes_Init](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - initializes the shape array and the offset **shX** and **shY**.
