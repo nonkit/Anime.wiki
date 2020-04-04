@@ -1,10 +1,10 @@
-# Polygon Array Specification
+# Shape Array Polygon Extension Specification
 
-Version 1.0.0<br>
+Version 1.0.1<br>
 Nonki Takahashi
 
 ## Purpose
-This specification defines the polygon array in Microsoft Small Basic programming language.  The typical application of the polygon array is the [Anime editor](http://github.com/nonkit/Anime).
+This specification defines the polygon extension for shape array in Microsoft Small Basic programming language.  The typical application of the polygon extension is the [Anime editor](http://github.com/nonkit/Anime).
 
 ## Requirements
 This specification assumes following systems.
@@ -12,15 +12,15 @@ This specification assumes following systems.
 - LitDev Extension
 
 ## Definitions
-This specification defines the data format of the shapes array and subroutines to manipulate the array.
+This specification defines the additional data format of the shape array and subroutines to manipulate the array.
 
 ### Data Format
 #### The Array
-The name of the array is **polygon**.
+The name of the array is **shape**.
 
 #### Indices
 In the shape array, following indices are used.
-- **func** - functions are **poly** (polygon) or **text**.
+- **func** - functions are **poly** (polygon).
 - **x** - the x co-ordinate on the left of the shape.
 - **y** - the y co-ordinate on the top of the shape.
 - **width** - width for polygon and text.
@@ -28,46 +28,26 @@ In the shape array, following indices are used.
 - **bc** - the color of the brush such as #FFFF00.
 - **pc** - the color of the pen such as #000000.
 - **pt** - pairs of the x and y co-ordinate for a polygon vertices such as "100,100 200,100, 200,200 100,200".
-- **text** - the text string for a text.
-- **fn** - the font name for a text.
-- **fs** - the font size for a text.
-- **fb** - "TRUE" if font bold for a text.
-- **fi** - "TRUE" if font italic for a text.
 - **name** - the user defined name of the polygon or text.
 - **obj** - (internal use only) the system provided shape name. 
 - **rx** - (internal use only) the x co-ordinate of original point for rotated shape. 
 - **ry** - (internal use only) the y co-ordinate of original point for rotated shape. 
-- **wx** - (internal use only) the x co-ordinate of Silverlight workaround point for rotated shape. 
-- **wy** - (internal use only) the y co-ordinate of Silverlight workaround point for rotated shape.
 
-![triangle](https://github.com/nonkit/Shapes/wiki/TriangleParam.png)
-
-### Virtual Functions (Read Only)
-These functions are read only and converted other functions above.
-
-- **func** - **hex** (hexagon), **para** (parallelogram) and **trap** (trapezoid) .
-- **ratio** - relative x position per height for the top left vertex (default value is 0.25). 
-
-![hexagon](https://github.com/nonkit/Shapes/wiki/Shape%20Array%20Specification_hexagon.PNG) 
+![polygon](https://github.com/nonkit/Shapes/wiki/PolygonParam.png)
 
 ### Subroutines
-- **[Polygon_Init](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - initializes the shape array and the offset **shX** and **shY**.
-- **[Polygon_CalcWidthAndHeight](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - (internal use only) calculates total width and height of shapes. 
-- **[Polygon_CalcRotateZoomPos](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - (internal use only) calculates position for rotated and zoomed shape.
-- **[Sprite_Add](https://gist.github.com/nonkit/c2b27b8f702313a1c68641bcf30ec2a8)** - adds the shapes as a group with a **name**. 
-- **[Sprite_Flip](https://gist.github.com/nonkit/3eabefdae4b223f77c90a8755bac3944)** - flips a group of shapes by **angle** around the y axis. 
-- **Group_Hide** - hides a group of shapes. 
-- **[Sprite_Move](https://gist.github.com/nonkit/5e388d70b95b5ad9001758f35d5db17d)** - moves a group of shapes to (**x**, **y**). 
-- **Group_Remove** - removes a group of shapes. 
-- **[Sprite_Rotate](https://gist.github.com/nonkit/6e520577d05505d041a8510d82cd214c)** - rotates a group of shapes by **angle** around the z axis. 
+- **[Shapes_Init](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - initializes the shape array and the offset **shX** and **shY**.
+- **[Shapes_CalcWidthAndHeight](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - (internal use only) calculates total width and height of shapes. 
+- **[Shapes_CalcRotateZoomPos](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - (internal use only) calculates position for rotated and zoomed shape.
+- **[Sprite_Add](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - adds the shapes as a group with a **name**. 
+- **[Sprite_Flip](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - flips a group of shapes by **angle** around the y axis. 
+- **Sprite_Hide** - hides a group of shapes. 
+- **[Sprite_Move](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - moves a group of shapes to (**x**, **y**). 
+- **Sprite_Remove** - removes a group of shapes. 
+- **[Sprite_Rotate](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - rotates a group of shapes by **angle** around the z axis. 
 - **Sprite_Show** - shows a group of shapes. 
-- **[Sprite_Zoom](https://gist.github.com/nonkit/37749dbc92f88601d013bc1ef1114e80)** - zooms a group of shapes.
+- **[Sprite_Zoom](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - zooms a group of shapes.
 ___
 ## See Also 
 - [Sprite Array Specification](https://github.com/nonkit/Anime/wiki/Sprite-Array-Specification) 
 ___
-Copyright © 2017-2020 Nonki Takahashi.
-
-[![Creative Commons License](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
