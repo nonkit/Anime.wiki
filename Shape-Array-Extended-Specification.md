@@ -1,6 +1,6 @@
 # Shape Array Extended Specification
 
-Version 1.0.2<br>
+Version 1.0.3<br>
 Nonki Takahashi
 
 ## Purpose
@@ -45,14 +45,14 @@ These functions are read only and converted other functions above.
 - **[Shapes_Init](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - initializes the shape array and the offset **shX** and **shY**.
 - **[Shapes_CalcWidthAndHeight](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - (internal use only) calculates total width and height of shapes. 
 - **[Shapes_CalcRotateZoomPos](https://gist.github.com/nonkit/7d271ce5f55b21056450c8e44f1a7732)** - (internal use only) calculates position for rotated and zoomed shape.
-- **[Sprite_Add](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - adds the shapes as a group with a **name**. 
-- **[Sprite_Flip](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - flips a group of shapes by **angle** around the y axis. 
-- **Sprite_Hide** - hides a group of shapes. 
-- **[Sprite_Move](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - moves a group of shapes to (**x**, **y**). 
-- **Sprite_Remove** - removes a group of shapes. 
-- **[Sprite_Rotate](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - rotates a group of shapes by **angle** around the z axis. 
-- **Sprite_Show** - shows a group of shapes. 
-- **[Sprite_Zoom](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - zooms a group of shapes.
+- **[Sprite_Add](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - adds the shapes as a sprite with a **name**. 
+- **[Sprite_Flip](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - flips a sprite of shapes by **angle** around the y axis. 
+- **Sprite_Hide** - hides a sprite of shapes. 
+- **[Sprite_Move](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - moves a sprite of shapes to (**x**, **y**). 
+- **Sprite_Remove** - removes a sprite of shapes. 
+- **[Sprite_Rotate](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - rotates a sprite of shapes by **angle** around the z axis. 
+- **Sprite_Show** - shows a sprite of shapes
+- **[Sprite_Zoom](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - zooms a sprite of shapes.
 ___
 ## See Also
 - [Shape Array Specification](https://github.com/nonkit/Shapes/wiki/Shape-Array-Specification)
