@@ -48,6 +48,7 @@ In the shape array, following indices are used.
 - **Sprite_Show** - shows a group of shapes. 
 - **[Sprite_Zoom](https://gist.github.com/nonkit/0c5a8ccaf3d175405db41ffc58a579b4)** - zooms a group of shapes.
 ___
-## See Also 
+## See Also
+- [Shape Array Specification](https://github.com/nonkit/Shapes/wiki/Shape-Array-Specification)
 - [Sprite Array Specification](https://github.com/nonkit/Anime/wiki/Sprite-Array-Specification) 
 ___
