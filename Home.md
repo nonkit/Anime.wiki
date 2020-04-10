@@ -11,3 +11,6 @@ ___
 - [Documentation](Documentation)
 - [How to Create Animation with Small Basic](https://social.msdn.microsoft.com/Forums/en-US/047dbf49-39cd-4055-9c5a-62387d02d823/how-to-create-animation-with-small-basic?forum=smallbasic) (MSDN Forum)
 
+# Other Languages
+- [[ホーム]] (Japanese)
+___

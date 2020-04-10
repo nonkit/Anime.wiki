@@ -8,3 +8,7 @@
 - [Sprite Array Specification](Sprite-Array-Specification) 
 
 ___
+# Other Languages
+- [[ドキュメント]] (Japanese)
+
+___
