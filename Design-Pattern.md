@@ -18,7 +18,7 @@ This document summarizes Anime's design principles.
 - [Coding Pattern](https://github.com/nonkit/SmallWikiPad/wiki/Small-Basic-Coding-Pattern)
 
 # Additional Resources
-- Eto, Koichi: Pattern, Wiki, XP - The Timeless Way of Creation, 2009
+- Eto, Kouichirou: Pattern, Wiki, XP - The Timeless Way of Creation, 2009
 
 # Other Languages
 - [[デザインパターン]] (Japanese)
