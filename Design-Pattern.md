@@ -3,7 +3,7 @@
 Version 0.0.2<br>
 Takahashi Nonki
 
-This document summarizes Anime's design principles.
+This document summarizes design principles for Anime.
 
 1. It should be a simple UI.
 1. Leverage the UIs already in the world. For example, Microsoft Office, Small Basic, LitDev Extension, figure editor.
