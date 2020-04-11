@@ -2,11 +2,11 @@
 
 # Shape Array Extended Specification
 
-Version 1.0.4<br>
+Version 1.0.5<br>
 Nonki Takahashi
 
 ## Purpose
-This specification defines the polygon and polyline extension for shape array in Microsoft Small Basic programming language.  The typical application of the polygon extension is the [Anime editor](http://github.com/nonkit/Anime). But the function is not implemented yet.
+This specification defines the polygon extension for shape array in Microsoft Small Basic programming language.  The typical application of the polygon extension is the [Anime editor](http://github.com/nonkit/Anime). But the function is not implemented yet.
 
 ## Requirements
 This specification assumes following systems.
@@ -22,7 +22,7 @@ The name of the array is **shape**.
 
 #### Indices
 In the shape array, following indices are used.
-- **func** - functions are **tri** (triangle) and **poly** (polygon or polyline).
+- **func** - functions are **tri** (triangle) and **poly** (polygon).
 - **x** - the x co-ordinate on the left of the shape.
 - **y** - the y co-ordinate on the top of the shape.
 - **x1** - the x co-ordinate of arbitrarily selected first vertex of the triangle.
@@ -35,7 +35,7 @@ In the shape array, following indices are used.
 - **height** - the height of the shape.
 - **bc** - the color of the brush such as "#FFFF00".
 - **pc** - the color of the pen such as "#000000".
-- **pt** - pairs of the x and y co-ordinate for the polygon or polyline vertices such as "100,100 200,100, 200,200 100,200".  The minimum number of vertices is 3.  The number of vertices is 4 or more and the first and last co-ordinates are the same for a polygon.
+- **pt** - pairs of the x and y co-ordinate for the polygon vertices such as "100,100 200,100, 200,200 100,200".  The minimum number of vertices is 3.
 - **name** - the user defined name of the shape.
 - **obj** - (internal use only) the system provided shape name. 
 - **rx** - (internal use only) the x co-ordinate of the shape for rotated or zoomed sprite.
