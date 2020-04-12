@@ -2,7 +2,7 @@
 
 # Shape Array Extended Specification
 
-Version 1.0.5<br>
+Version 1.0.6<br>
 Nonki Takahashi
 
 ## Purpose
@@ -33,9 +33,11 @@ In the shape array, following indices are used.
 - **y2** - the y co-ordinate of arbitrarily selected third vertex of the triangle.
 - **width** - the width of the shape.
 - **height** - the height of the shape.
-- **bc** - the color of the brush such as "#FFFF00".
-- **pc** - the color of the pen such as "#000000".
 - **pt** - pairs of the x and y co-ordinate for the polygon vertices such as "100,100 200,100, 200,200 100,200".  The minimum number of vertices is 3.
+- **pw** - the width of the pen.
+- **pc** - the color of the pen such as "#000000".
+- **bc** - the color of the brush such as "#FFFF00".
+- **fr** - fill rule for the polygon.  The value is "EvenOdd" or "NonZero".  The default value is "NonZero".
 - **name** - the user defined name of the shape.
 - **obj** - (internal use only) the system provided shape name. 
 - **rx** - (internal use only) the x co-ordinate of the shape for rotated or zoomed sprite.
